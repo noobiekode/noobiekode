@@ -1,23 +1,76 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img alt="Rohit Pandey, indie developer" src="assets/header-light.svg" width="100%" />
+</picture>
 
-# 💫 About Me:
-💻 I’m a Full-Stack Indie Developer building apps and web applications.<br>🎬 I work full-time as a Video & Motion Designer, specializing in video editing, motion graphics, and visual storytelling.<br>🤖 I create AI-generated videos and explore AI-powered creative workflows using Higgsfield, ChatGPT Astra, and Claude Opus.<br>🚀 I love combining development, motion design, and AI to build creative digital experiences.<br>👯 I’m open to collaborations<br>💬 Ask me about Full-Stack Development, Motion Design, and AI Creative Work.
+I build web and mobile apps end to end, on my own. A few of them are live on the App Store and in production right now.
 
+Most days that means Next.js and Node on the web, Flutter or SwiftUI on the phone, and Claude in the loop so one person can ship like a small team.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rohitpandeey) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/noobiekode)
+I commit every day. Eat, code, sleep, repeat.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+Want to build something together? Email is the fastest way to reach me.
 
-# 💻 Designer Tools:
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+## Things I've made
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=noobiekode&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=noobiekode&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=noobiekode&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**[SwapMac](https://noobiekode.github.io/SwapMac-releases/)** shows what's filling your Mac before you delete anything. It explains every folder in plain English: what it is, which app owns it, and whether it's safe to clear. Nothing is removed until you approve it, and everything goes to the Trash first.<br>
+<sub>macOS app · Swift & SwiftUI · Apple silicon and Intel · free to try</sub>
 
----
-[![](https://visitcount.itsvg.in/api?id=noobiekode&icon=0&color=0)](https://visitcount.itsvg.in)
+**[buckclips](https://github.com/noobiekode/buckclips)** (open source) turns streams, podcasts and long videos into Shorts, Reels and TikTok clips. It finds the best moments, cuts them, adds captions and packages each clip with a title and thumbnail. It's a self-hosted alternative to OpusClip, with live clipping while a stream runs and an MCP server for AI agents.<br>
+<sub>Python · MIT · Docker · runs on macOS, Windows and Linux</sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I build
+
+- **Web apps.** Next.js and React on the front, Node.js and Postgres behind it, Nginx in front of it all.
+- **Mobile and Mac apps.** Flutter for iOS and Android, SwiftUI when it needs to feel native. I take them all the way through review and onto the store, subscriptions included.
+- **The unglamorous parts.** Auth, sockets, caching, payments, and the bits that keep an app fast after launch.
+
+## Stack
+
+<table>
+  <tr>
+    <td><sub>LANGUAGES</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,bash&perline=10" height="40" alt="JavaScript, TypeScript, Python, Shell" /></td>
+  </tr>
+  <tr>
+    <td><sub>FRONTEND</sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap&perline=10" height="40" alt="React, Next.js, Redux, Tailwind CSS, Bootstrap" /><br>
+      <sub>React Router · React Hook Form · React Query · Zod · Context API · Framer Motion</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><sub>BACKEND & DATA</sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,mysql,mongodb,redis&perline=10" height="40" alt="Node.js, Prisma, PostgreSQL, MySQL, MongoDB, Redis" /><br>
+      <sub>Socket.IO</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><sub>MOBILE</sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,swift,sqlite&perline=10" height="40" alt="Flutter, Dart, Swift, SQLite" /><br>
+      <sub>SwiftUI · Riverpod · Drift · RevenueCat</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><sub>DEVOPS & TOOLS</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=nginx,git,github,npm&perline=10" height="40" alt="Nginx, Git, GitHub, npm" /></td>
+  </tr>
+</table>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noobiekode/noobiekode/output/github-snake-dark.svg" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/noobiekode/noobiekode/output/github-snake.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=noobiekode&theme=transparent&hide_border=true&ring=FF6A3D&fire=FF6A3D&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=noobiekode&theme=transparent&hide_border=true&ring=FF6A3D&fire=FF6A3D&currStreakLabel=1F2328&sideLabels=59636E&currStreakNum=1F2328&sideNums=1F2328&dates=59636E&stroke=D0D7DE" />
+</picture>
+
+## Elsewhere
+
+X: [@noobiekode](https://x.com/noobiekode) &nbsp;·&nbsp; Email: [rohitpandeey@icloud.com](mailto:rohitpandeey@icloud.com)
